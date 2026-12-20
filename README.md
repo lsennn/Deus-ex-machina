@@ -113,6 +113,27 @@ V5 brings **Continuity** (live scene tracking on by default), **Foreshadowing**,
 
 ## Screenshots
 
+*A whole V5 reply on the Night Folio Full Page, which wraps the message in Folio paper with prismatic corner accents: the Scene Plan folded at the top, the Tracker dateline over a rainy night, a Peek thought chip ("Sinann keeps a thought"), dialogue in the character's color, and a Sage insight opened from the highlighted phrase "covered well-figure". The collapsed DEM Active Modules tray at the bottom shows an icon for each module that arrived this turn.*
+<img width="874" alt="A full V5 reply on the Night Folio Full Page with Tracker, Peek thought, Sage insight and the collapsed Active Modules tray" src="assets/v5.demo2.png" />
+
+*The Scene Plan, opened: Phi's Take as a quote, the Prose Plan as a beat timeline, the Undercurrents move applied this turn, and Reading the Room, which splits Context from Subtext beside the Diaries and Story Outline checks.*
+<img width="874" alt="Scene Plan with Phi's Take, Prose Plan, Undercurrents and Reading the Room" src="assets/v5.demo1.png" />
+
+*Continuity, in the tray's fore-edge index: the room and who can hear (Stage), open questions and objects with what each binds (Active), and the cues characters caught this turn (Reads).*
+<img width="874" alt="Continuity tab with Stage, Active and Reads" src="assets/v5.demo3.png" />
+
+*Foreshadowing, opened from behind Spoilers: a major slow-burn twist, how close it is to its reveal, and the trigger that sets it off.*
+<img width="874" alt="Foreshadowing tab with a major twist and its trigger" src="assets/v5.demo4.png" />
+
+*Story Outline: the central question, the likely ending, three acts and a payoff, Act I's point counter, and the next changes Phi has planned, each with its approach, readiness and trigger.*
+<img width="874" alt="Story Outline tab with acts, payoff and planned beats" src="assets/v5.demo5.png" />
+
+*Memory: the recap of the latest turn. With Summarize, recaps replace exchanges older than the latest 20 messages.*
+<img width="874" alt="Memory tab with a turn recap" src="assets/v5.demo6.png" />
+
+<details>
+<summary><b>V4 screenshots</b></summary>
+
 *The animated Tracker scene, the story, and a Fate roll that failed: the note shows the roll and what it needed.*
 <img width="874" alt="Tracker, story and a failed Fate roll" src="assets/v4.demo.1.png" />
 
@@ -124,6 +145,8 @@ V5 brings **Continuity** (live scene tracking on by default), **Foreshadowing**,
 
 *Diaries: a character's private entry, in its own tab.*
 <img width="865" alt="Diaries tab" src="assets/v4.demo.4.png" />
+
+</details>
 
 <details>
 <summary><b>V3 screenshots</b></summary>
